@@ -197,9 +197,9 @@ button {
     border-bottom: var(--border);
 
     /* The supplied image contains both the cream area and workspace.
-       Keep Home_bg.png inside the Images folder. */
+       Keep Home_bg.webp inside the Images folder. */
     background-color: var(--cream);
-    background-image: url("Images/Home_bg.png");
+    background-image: url("Images/Home_bg.webp");
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center center;
@@ -746,7 +746,7 @@ button {
         border-top: var(--border);
 
         background-color: #ffbd08;
-        background-image: url("Images/Home_bg.png");
+        background-image: url("Images/Home_bg.webp");
         background-repeat: no-repeat;
         background-size: auto 100%;
         background-position: 72% center;
@@ -861,7 +861,7 @@ button {
     font-family: Consolas, "Courier New", monospace;
 
     background-color: var(--about-cream);
-    background-image: url("Images/About_bg.png");
+    background-image: url("Images/About_bg.webp");
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center top;
