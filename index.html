@@ -839,44 +839,134 @@
 
 
         <!-- RIGHT: Direct contact panel (form temporarily unavailable) -->
-        <div class="contact-form-card contact-unavailable-card">
+        
+<!-- RIGHT: Contact form -->
+<div class="contact-form-card">
 
-            <div class="contact-form-eyebrow">
-                <span class="contact-form-label">PROJECT ENQUIRIES</span>
-                <span class="contact-label-line"></span>
+    <div class="contact-form-eyebrow">
+        <span class="contact-form-label">PROJECT ENQUIRIES</span>
+        <span class="contact-label-line"></span>
+    </div>
+
+    <div class="contact-form-heading-row">
+        <h2 class="contact-form-heading">
+            Let’s <span>Talk</span>
+        </h2>
+        <p class="contact-form-intro">
+            Tell me a little about your project. I'll get back to you by email.
+        </p>
+    </div>
+
+    <form data-contact-form>
+
+        <div class="contact-form-grid">
+
+            <div class="contact-field">
+                <label for="contact-name">Your Name *</label>
+                <input
+                    type="text"
+                    id="contact-name"
+                    name="name"
+                    placeholder="Enter your name"
+                    minlength="2"
+                    maxlength="100"
+                    autocomplete="name"
+                    required
+                >
             </div>
 
-            <div class="contact-form-heading-row">
-                <h2 class="contact-form-heading">
-                    Let’s <span>Talk</span>
-                </h2>
-                <p class="contact-form-intro">
-                    The enquiry form is temporarily unavailable while I prepare
-                    a new submission system.
-                </p>
+            <div class="contact-field">
+                <label for="contact-email">Email Address *</label>
+                <input
+                    type="email"
+                    id="contact-email"
+                    name="email"
+                    placeholder="you@example.com"
+                    maxlength="254"
+                    autocomplete="email"
+                    required
+                >
             </div>
 
-            <div class="contact-unavailable-message">
-                <span class="contact-unavailable-icon" aria-hidden="true">✉</span>
-                <h3>Have a project in mind?</h3>
-                <p>
-                    You can contact me directly by email. Include a short
-                    description of your project and the best way to reach you.
-                </p>
-                <a class="contact-submit-button contact-email-button"
-                   href="mailto:pinaki.startup@gmail.com?subject=Website%20Project%20Enquiry">
-                    Email PINAKI <span aria-hidden="true">→</span>
-                </a>
-                <p class="contact-privacy">
-                    🔒 Please avoid sending passwords, payment details or other
-                    sensitive information by ordinary email. See the
-                    <a href="privacy-policy.html">Privacy Policy</a>.
-                </p>
+            <div class="contact-field">
+                <label for="project-type">Project Type *</label>
+                <select id="project-type" name="project_type" required>
+                    <option value="" disabled selected>Select a project</option>
+                    <option value="Restaurant Website">Restaurant Website</option>
+                    <option value="Cafe Website">Cafe Website</option>
+                    <option value="Business Website">Business Website</option>
+                    <option value="Portfolio Website">Portfolio Website</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <div class="contact-field">
+                <label for="project-budget">Estimated Budget</label>
+                <input
+                    type="text"
+                    id="project-budget"
+                    name="budget"
+                    placeholder="Optional"
+                    maxlength="80"
+                >
+            </div>
+
+            <div class="contact-field contact-message-field">
+                <label for="contact-message">Project Details *</label>
+                <textarea
+                    id="contact-message"
+                    name="message"
+                    placeholder="Tell me about your project..."
+                    minlength="20"
+                    maxlength="3000"
+                    required
+                ></textarea>
             </div>
 
         </div>
-    </div>
-</section>
+
+        <!-- Honeypot spam protection -->
+        <div hidden aria-hidden="true">
+            <label for="contact-website">Leave this field empty</label>
+            <input
+                type="text"
+                id="contact-website"
+                name="website"
+                tabindex="-1"
+                autocomplete="off"
+            >
+        </div>
+
+        <div class="contact-form-bottom">
+
+            <!-- Cloudflare Turnstile -->
+            <div
+                class="cf-turnstile"
+                data-sitekey="0x4AAAAAAGsdSXW9geJV8aBP"
+                data-theme="light"
+            ></div>
+
+            <button type="submit" class="contact-submit-button">
+                Send Enquiry
+                <span class="contact-submit-arrow" aria-hidden="true">→</span>
+            </button>
+
+        </div>
+
+        <p class="contact-form-status"
+           data-contact-status
+           role="status"
+           aria-live="polite"></p>
+
+        <p class="contact-privacy">
+            Your enquiry will be processed to respond to your project request.
+            Please don't submit passwords or payment information.
+            See our <a href="privacy-policy.html">Privacy Policy</a>.
+        </p>
+
+    </form>
+</div>
+
 <!-- =============== END CONTACT SECTION =============== -->
 
 
